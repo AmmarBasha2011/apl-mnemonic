@@ -1,20 +1,20 @@
 {
-  "name": "mnemonic",
-  "package": "mnemonic",
-  "version": "1.0.0",
-  "title": "مكتبة mnemonic — مكتبة mnemonic للغة APL للغة APL",
-  "description": "مكتبة mnemonic للغة APL. كلمات عربية للغة APL تلف حزمة mnemonic.",
-  "entry": "mnemonic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mnemonic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mnemonic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mnemonic"
+ "name": "mnemonic",
+ "package": "mnemonic",
+ "version": "1.0.0",
+ "title": "مكتبة mnemonic للغة APL",
+ "description": "مكتبة mnemonic للغة APL. كلمات عربية للغة APL تلف حزمة mnemonic.",
+ "entry": "mnemonic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mnemonic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mnemonic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mnemonic"
 }
