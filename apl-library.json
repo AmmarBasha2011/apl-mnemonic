@@ -3,7 +3,7 @@
  "package": "mnemonic",
  "version": "1.0.0",
  "title": "مكتبة mnemonic للغة APL",
- "description": "مكتبة mnemonic للغة APL. كلمات عربية للغة APL تلف حزمة mnemonic.",
+ "description": "توليد عبارات استرداد بيتكوين (BIP-0039) بأسماء عربية: العبارات وترميز Base58.",
  "entry": "mnemonic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
